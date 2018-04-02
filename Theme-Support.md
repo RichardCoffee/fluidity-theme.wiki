@@ -1,0 +1,1 @@
+This class handles all wordpress theme support tasks.
