@@ -64,7 +64,7 @@ filter: 'fluid_support_custom_header'
 
 ### [custom_logo](https://codex.wordpress.org/Theme_Logo)
 
-filter: 'fluid__support_custom_logo'
+filter: 'fluid_support_custom_logo'
 
 ### [html5](https://codex.wordpress.org/Theme_Markup)
 
