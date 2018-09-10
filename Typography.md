@@ -9,3 +9,5 @@ As an example, to load Raleway, use this:
 This will enqueue the font in wordpress, and thus inject the necessary html to retrieve the font in accordance to the standards laid out by ```https://fonts.google.com```
 
 Multiple fonts can be loaded in this manner.  Just add a separate call for each font you want to load.
+
+After that you can use the font in the css file in a normal fashion.
